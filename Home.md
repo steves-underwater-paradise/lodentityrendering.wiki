@@ -1,1 +1,1 @@
-Welcome to the Distant Horizons: Entity Rendering wiki!
+Welcome to the LOD Entity Rendering wiki!
